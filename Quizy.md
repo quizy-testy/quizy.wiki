@@ -1,0 +1,1 @@
+To repozytorium jest do przechowywania kodów źródłowych strony z quizami, testami wiedzy i ankietami [quizy](http://quizz.pl/).
